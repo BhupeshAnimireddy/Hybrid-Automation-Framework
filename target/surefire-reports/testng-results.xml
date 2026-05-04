@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-04T13:30:34 IST" name="Command line suite" finished-at="2026-05-04T13:30:41 IST" duration-ms="6724">
+    <groups>
+    </groups>
+    <test started-at="2026-05-04T13:30:34 IST" name="Command line test" finished-at="2026-05-04T13:30:41 IST" duration-ms="6724">
+      <class name="testcases.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginTest@2756c0a7]" started-at="2026-05-04T13:30:34 IST" name="setUp" finished-at="2026-05-04T13:30:36 IST" duration-ms="1546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLogin()[pri:0, instance:testcases.LoginTest@2756c0a7]" started-at="2026-05-04T13:30:36 IST" name="verifyLogin" finished-at="2026-05-04T13:30:40 IST" duration-ms="4650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDownReport(org.testng.ITestResult)[pri:0, instance:testcases.LoginTest@2756c0a7]" started-at="2026-05-04T13:30:40 IST" name="tearDownReport" finished-at="2026-05-04T13:30:41 IST" duration-ms="289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLogin status=SUCCESS method=LoginTest.verifyLogin()[pri:0, instance:testcases.LoginTest@2756c0a7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@2756c0a7]" started-at="2026-05-04T13:30:41 IST" name="tearDown" finished-at="2026-05-04T13:30:41 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.LoginTest -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>
